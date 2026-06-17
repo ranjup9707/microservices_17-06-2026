@@ -1,0 +1,20 @@
+server:
+  port: 7000
+
+spring:
+  application:
+    name: CONFIG-SERVER
+
+  cloud:
+    config:
+      server:
+        git:
+          uri: https://github.com/ranjup9707/microservices_config_server.git
+          default-label: main #branch name
+          clone-on-start: true
+
+management:
+   endpoints:
+     web:
+       exposure:
+         include: health, info

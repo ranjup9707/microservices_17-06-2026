@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: STUDENT-SERVICE
+
+  profiles:
+    active: dev
+
+  config:
+    import: configserver:http://localhost:7000

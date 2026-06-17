@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: API-GATEWAY
+
+  config:
+    import: configserver:http://localhost:7000

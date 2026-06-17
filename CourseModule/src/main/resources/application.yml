@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: COURSE-SERVICE
+
+  config:
+    import: configserver:http://localhost:7000
